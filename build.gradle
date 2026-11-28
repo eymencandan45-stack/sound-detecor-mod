@@ -19,12 +19,7 @@ loom {
 	}
 }
 
-	mods {
-		"template-mod" {
-			sourceSet sourceSets.main
-		}
-	}
-
+	
 
 dependencies {
 	// To change the versions see the gradle.properties file
