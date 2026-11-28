@@ -12,7 +12,12 @@ repositories {
 }
 
 loom {
-	splitEnvironmentSourceSets()
+	mods {
+		"template-mod" {
+			sourceSet sourceSets.main
+		}
+	}
+}
 
 	mods {
 		"template-mod" {
