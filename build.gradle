@@ -22,7 +22,6 @@ loom {
 	mods {
 		"template-mod" {
 			sourceSet sourceSets.main
-			sourceSet sourceSets.client
 		}
 	}
 }
